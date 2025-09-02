@@ -1,0 +1,1 @@
+# 10-sinif-kimya-tam-izleme-kitabi-2025
